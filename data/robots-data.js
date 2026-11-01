@@ -24,7 +24,7 @@ export const robots = [
     awards: ["Event Winner — STEMGals", "Event Finalist — NTX Tournament of Robots"],
     photoId: "robot-2024",
     photoUrl: "assets/robot-2024.jpg",
-    albumUrl: "https://photos.google.com/album/AF1QipNbltNs3O5ByTuZvk5ZEP_c6NY2H1czx6TpsJev?pli=1",
+    albumUrl: "https://photos.app.goo.gl/vxRVvoYmgXHa2EjM9",
   },
   {
     year: 2023, name: "Patrick", game: "CHARGED UP",
@@ -48,6 +48,7 @@ export const robots = [
     awards: [],
     photoId: "robot-2020",
     photoUrl: "assets/robot-2020-evelyn.jpg",
+    albumUrl: "https://photos.app.goo.gl/4enidPAhMsdWGPak8",
   },
   {
     year: 2019, name: "Chango", game: null,
